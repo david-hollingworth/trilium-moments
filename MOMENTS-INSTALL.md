@@ -11,7 +11,13 @@ Task log         (Task Manager, unchanged)
 
 It is one Python file (`moments.py`, standard library only) that runs on the apps server beside Trilium. It talks to Trilium through ETAPI, and your phone reaches it over Tailscale. The ETAPI token stays on the server. The web page can only **add a line** and **read today's list**.
 
-**What you need:** Trilium running on the apps server (port 8080, as at present), Python 3.8 or newer (Ubuntu has it), and Tailscale on the server and the phone. The commands below assume the service user `dhollingworth`. Change it if yours differs.
+**What you need:** 
+
+- Trilium running on the apps server,
+- Python 3.8 or newer (Ubuntu has it),
+- Tailscale on the server and the phone. 
+
+Change the user name and group and server ports to suit your own installation.
 
 ---
 
